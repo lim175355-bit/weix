@@ -17,9 +17,9 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - name: Install Capacitor & init Android
+     - name: Install Capacitor & init Android
         run: |
-          npm ci
+          npm install
           npx cap add android || true
           npx cap sync android
       - name: Build Debug APK
